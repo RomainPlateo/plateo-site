@@ -1270,7 +1270,7 @@ def page_mentions():
 </main>
 '''
     return head("Mentions légales et politique de confidentialité | Plateo",
-                "Mentions légales du site Plateo (PLATEO SASU, Marseille) et politique de confidentialité : données collectées, finalités, durées de conservation et droits.",
+                "Mentions légales du site Plateo (PLATEO SARL, Marseille) et politique de confidentialité : données collectées, finalités, durées de conservation et droits.",
                 url, root, ld) + body + foot(root)
 
 
